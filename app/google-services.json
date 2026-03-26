@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "915495700337",
+    "project_id": "goldencoffee-61614",
+    "storage_bucket": "goldencoffee-61614.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915495700337:android:cf0173bccecb8d595818d0",
+        "android_client_info": {
+          "package_name": "com.goldencoffee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd5Iu9nybx6D-Ph-TSSfMGIpxlaR8MrZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+} 

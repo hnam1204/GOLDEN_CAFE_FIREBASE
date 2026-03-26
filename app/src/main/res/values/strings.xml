@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Golden Coffee</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_cart">Giỏ hàng</string>
+    <string name="nav_orders">Đơn hàng</string>
+    <string name="nav_profile">Tài khoản</string>
+
+    <!-- Home Screen -->
+    <string name="hello_message">Chào bạn!</string>
+    <string name="search_hint">Tìm thức uống của bạn…</string>
+    <string name="categories">Danh mục</string>
+    <string name="special_for_you">Món mới cho bạn</string>
+    <string name="off_20">GIẢM 10%</string>
+    <string name="first_order_desc">Ưu đãi đơn hàng đầu tiên</string>
+    <string name="guest">Khách</string>
+    <string name="popular_suggestions">Gợi ý phổ biến</string>
+    <string name="recent_searches">Tìm kiếm gần đây</string>
+    <string name="popular_keywords">Từ khóa phổ biến</string>
+    <string name="featured_products">Món nổi bật</string>
+    <string name="search_result_for">Kết quả cho \"%1$s\"</string>
+
+    <!-- Product Detail -->
+    <string name="description">Giới thiệu về món</string>
+    <string name="select_size">Chọn kích cỡ (Size)</string>
+    <string name="sugar_level">Độ ngọt</string>
+    <string name="ice_level">Mức đá</string>
+    <string name="add_to_cart">Thêm vào giỏ hàng</string>
+    <string name="added_to_cart">Đã thêm vào giỏ hàng!</string>
+    <string name="no_ice">Không đá</string>
+
+    <!-- Cart -->
+    <string name="my_cart">Giỏ hàng của bạn</string>
+    <string name="subtotal">Tạm tính</string>
+    <string name="delivery_fee">Phí giao hàng</string>
+    <string name="total">Tổng cộng</string>
+    <string name="checkout">Đặt hàng</string>
+    <string name="cart_empty">Giỏ hàng của bạn đang trống.</string>
+    <string name="cart_item_options">Size %1$s | Đường %2$s | Đá %3$s</string>
+    <string name="confirm_delete">Xác nhận xóa</string>
+    <string name="delete_item_msg">Bạn có chắc chắn xóa món này không?</string>
+    <string name="delete">Xóa</string>
+    <string name="close">Đóng</string>
+    <string name="item_removed">Đã xóa sản phẩm khỏi giỏ hàng</string>
+
+    <!-- Checkout -->
+    <string name="shipping_address">Thông tin giao hàng</string>
+    <string name="full_name">Họ và tên người nhận</string>
+    <string name="phone_number">Số điện thoại</string>
+    <string name="address">Địa chỉ giao hàng</string>
+    <string name="payment_method">Phương thức thanh toán</string>
+    <string name="cash_on_delivery">Tiền mặt</string>
+    <string name="bank_transfer">Chuyển khoản (QR Code)</string>
+    <string name="credit_card">Thẻ ngân hàng</string>
+    <string name="e_wallet">Ví điện tử</string>
+    <string name="place_order">Xác nhận thanh toán</string>
+    <string name="qr_instruction">Vui lòng quét mã QR bên dưới để thanh toán đơn hàng</string>
+    <string name="qr_error">Không thể tải mã QR</string>
+
+    <!-- Order Success -->
+    <string name="order_placed_success">Đặt hàng thành công!</string>
+    <string name="order_preparing_desc">Đơn hàng đang được chuẩn bị và sẽ sớm giao đến bạn.</string>
+    <string name="estimated_delivery">Dự kiến giao trong</string>
+    <string name="back_to_home">Quay lại Trang chủ</string>
+    <string name="mins">phút</string>
+    <string name="order_id_label">Mã đơn hàng: #%1$s</string>
+
+    <!-- Orders History -->
+    <string name="order_history">Lịch sử đơn hàng</string>
+    <string name="no_orders_yet">Bạn chưa có đơn hàng nào.</string>
+    <string name="status_preparing">Đang chuẩn bị</string>
+    <string name="status_delivering">Đang giao hàng</string>
+    <string name="status_completed">Đã hoàn thành</string>
+    <string name="order_id_prefix">Mã đơn: #%1$s</string>
+
+    <!-- Profile -->
+    <string name="my_profile">Tài khoản</string>
+    <string name="my_favorites">Danh sách yêu thích</string>
+    <string name="settings">Cài đặt</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="guest_msg">Đăng nhập để nhận nhiều ưu đãi và quản lý đơn hàng tốt hơn.</string>
+    <string name="logged_out">Đã đăng xuất</string>
+    <string name="view_orders">Xem đơn hàng</string>
+    <string name="favorites_feature">Tính năng yêu thích</string>
+    <string name="feature_in_development">Đang cập nhật: %1$s</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Chào mừng bạn!</string>
+    <string name="login_subtitle">Đăng nhập để bắt đầu trải nghiệm</string>
+    <string name="login">Đăng nhập</string>
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="register">Đăng ký thành viên</string>
+    <string name="register_now">Đăng ký ngay</string>
+    <string name="create_account">Tạo tài khoản</string>
+    <string name="dont_have_account">Chưa có tài khoản? </string>
+    <string name="already_have_account">Đã có tài khoản? </string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="forgot_password_title">Quên mật khẩu</string>
+    <string name="send_otp">Gửi mã OTP</string>
+    <string name="verify_otp">Xác nhận</string>
+    <string name="new_password">Mật khẩu mới</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+
+    <!-- Messages -->
+    <string name="please_fill_all">Vui lòng điền đầy đủ thông tin</string>
+    <string name="account_created">Chào mừng thành viên mới!</string>
+    <string name="login_to_buy">Vui lòng đăng nhập để tiến hành đặt hàng</string>
+    <string name="login_required">Vui lòng đăng nhập để sử dụng tính năng này</string>
+    <string name="copy_success">Đã sao chép số tài khoản</string>
+    <string name="error_otp_invalid">Mã OTP không chính xác</string>
+    <string name="otp_sent">Mã đã được gửi đến Email của bạn</string>
+    <string name="reset_password_success">Đổi mật khẩu thành công! Hãy đăng nhập lại.</string>
+    <string name="password_mismatch">Mật khẩu xác nhận không khớp</string>
+    <string name="email_empty">Vui lòng nhập Email</string>
+    <string name="otp_verifying">Vui lòng chờ...</string>
+    <string name="otp_resend">Gửi lại mã</string>
+    <string name="email_error">Lỗi: Không thể gửi Email</string>
+</resources>

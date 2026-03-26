@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Golden Coffee"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GoldenCoffee"
+        android:usesCleartextTraffic="true">
+        
+        <activity
+            android:name="com.goldencoffee.ui.activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.GoldenCoffee">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name="com.goldencoffee.ui.activities.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+            
+        <activity
+            android:name="com.goldencoffee.ui.activities.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.goldencoffee.ui.activities.ForgotPasswordActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+            
+        <activity
+            android:name="com.goldencoffee.ui.activities.MainActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name="com.goldencoffee.ui.activities.ProductDetailActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name="com.goldencoffee.ui.activities.CheckoutActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name="com.goldencoffee.ui.activities.OrderSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.goldencoffee.ui.activities.OrderHistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.goldencoffee.ui.activities.OrderDetailActivity"
+            android:exported="false" />
+            
+    </application>
+
+</manifest>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Golden Coffee"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GoldenCoffee">
+        
+        <activity
+            android:name=".ui.activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.GoldenCoffee">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name=".ui.activities.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+            
+        <activity
+            android:name=".ui.activities.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+            
+        <activity
+            android:name=".ui.activities.MainActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.ProductDetailActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.CheckoutActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.OrderSuccessActivity"
+            android:exported="false" />
+            
+    </application>
+
+</manifest>

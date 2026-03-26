@@ -1,0 +1,81 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.GoldenCoffee" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_main</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- Typography -->
+        <item name="textAppearanceHeadline5">@style/AppTextAppearance.Headline5</item>
+        <item name="textAppearanceHeadline6">@style/AppTextAppearance.Headline6</item>
+        <item name="textAppearanceSubtitle1">@style/AppTextAppearance.Subtitle1</item>
+        <item name="textAppearanceBody1">@style/AppTextAppearance.Body1</item>
+    </style>
+
+    <!-- Bottom Sheet Dialog Theme -->
+    <style name="BottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+    </style>
+
+    <style name="BottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <!-- Custom Typography Styles -->
+    <style name="AppTextAppearance.Headline5" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="AppTextAppearance.Headline6" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="AppTextAppearance.Subtitle1" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="AppTextAppearance.Body1" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.App.CornerRadius8" parent="">
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.App.CornerRadius16" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.App.CornerRadius24" parent="">
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Widget.App.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardBackgroundColor">@color/card_bg</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/divider</item>
+    </style>
+
+    <style name="Widget.App.Button" parent="Widget.MaterialComponents.Button">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.App.CornerRadius24</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/text_main</item>
+    </style>
+</resources>
